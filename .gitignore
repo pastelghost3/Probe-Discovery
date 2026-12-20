@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+targets_probe.txt
+*.txt
+!requirements.txt
