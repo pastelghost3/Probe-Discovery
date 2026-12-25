@@ -6,3 +6,4 @@ venv/
 targets_probe.txt
 *.txt
 !requirements.txt
+*.bak
